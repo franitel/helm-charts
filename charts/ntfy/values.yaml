@@ -40,6 +40,15 @@ service:
   type: ClusterIP
   port: 80
 
+tls:
+  enabled: false
+  secretName: ""
+  port: 443
+
+nodePortService:
+  enabled: false
+  nodePort: 30443
+
 ingress:
   enabled: false
   className: ""

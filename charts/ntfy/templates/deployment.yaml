@@ -43,10 +43,20 @@ spec:
               subPath: server.yml
               readOnly: true
             {{- end }}
+            {{- if .Values.tls.enabled }}
+            - mountPath: /certs
+              name: tls-certs
+              readOnly: true
+            {{- end }}
           ports:
             - name: http
               containerPort: {{ .Values.service.port }}
               protocol: TCP
+            {{- if .Values.tls.enabled }}
+            - name: https
+              containerPort: {{ .Values.tls.port }}
+              protocol: TCP
+            {{- end }}
             - name: metrics
               containerPort: 9090
               protocol: TCP
@@ -73,6 +83,11 @@ spec:
 {{- else }}
           emptyDir: {}
 {{- end -}}
+{{- if .Values.tls.enabled }}
+        - name: tls-certs
+          secret:
+            secretName: {{ .Values.tls.secretName }}
+{{- end }}
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}
