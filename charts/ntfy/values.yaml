@@ -49,6 +49,8 @@ nodePortService:
   enabled: false
   nodePort: 30443
 
+podLabels: {}
+
 ingress:
   enabled: false
   className: ""
