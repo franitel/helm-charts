@@ -27,6 +27,25 @@ entries:
   ntfy:
   - apiVersion: v2
     appVersion: v2.39.0
+    created: "2026-12-29T20:24:16.625682255Z"
+    description: A self-hosted HTTP based pub sub notification service.
+    digest: fb82dd8c928d95f566572bb59478c12c44ee516663b41e854678dc672e29c28f
+    home: https://github.com/sarab97/helm-chart
+    icon: https://raw.githubusercontent.com/binwiederhier/ntfy/main/docs/static/img/ntfy.png
+    keywords:
+    - pubsub
+    - notification
+    maintainers:
+    - name: Sarab Singh
+    name: ntfy
+    sources:
+    - https://github.com/binwiederhier/ntfy
+    type: application
+    urls:
+    - https://github.com/franitel/helm-charts/releases/download/ntfy-0.1.10/ntfy-0.1.10.tgz
+    version: 0.1.10
+  - apiVersion: v2
+    appVersion: v2.39.0
     created: "2026-12-27T21:18:53.296838382Z"
     description: A self-hosted HTTP based pub sub notification service.
     digest: b2773803e6208f41c1feb01205c60578c055d60a3bf3db312e2de936591caadc
@@ -74,4 +93,4 @@ entries:
     urls:
     - https://github.com/franitel/helm-charts/releases/download/syncthing-0.1.0/syncthing-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-27T21:18:53.296866213Z"
+generated: "2026-12-29T20:24:16.625694463Z"
